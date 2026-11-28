@@ -2,6 +2,20 @@
 
 This study investigates how to distribute a fixed importance-sampling budget across observations to reduce posterior-mean estimation error. The initial method learns observation-specific self-normalized importance sampling (SNIS) asymptotic variance offline. Subsequent experiments test simpler allocation rules, proposal quality, posterior reference reliability, and the finite-sample accuracy of the asymptotic objective.
 
+## Reproduce the experiments
+
+Clone this repository and install the dependencies:
+
+```bash
+git clone https://github.com/PujanAvaiya/Task-Aware-Importance-Sampling.git
+cd Task-Aware-Importance-Sampling
+python -m pip install -r requirements.txt
+```
+
+Open the notebooks below in Jupyter or Google Colab. The saved outputs and result directories document the original runs; some follow-up notebooks require earlier experiment artifacts or dataset access. Start with the amortized allocation notebook for the original method and the structured coverage notebook for the later Wi-Fi localization study.
+
+The mathematical reports are available as LaTeX sources in [docs/](docs/). The main conclusions, including negative results, are summarized below. The repository contains both the initial study and subsequent follow-up experiments.
+
 ## Experiments
 
 | Stage | Notebook | Results |
